@@ -25,6 +25,30 @@
 
 NOTE: This project will only support the latest stable version of Plex.
 
+## Where to find it in Plex Web
+
+MetaTube is a **Metadata Agent**, not a Channel/Plug-in. After copying the
+bundle and restarting Plex, it will **not** appear under
+`Settings → Plugins` (that sidebar is reserved for Channels/Plug-ins such as
+Webhooks, IP cameras, Trakt.tv, etc.). Instead, look for it in one of these
+two places:
+
+- **`Settings → Agents`** — the current Plex Web agent list, or
+- **`Settings → 代理（旧）`** — the legacy agent sidebar (the only place
+  Plex Web lists it on some versions / skins).
+
+Once found, configure the agent's `API server` and `API token` preferences,
+then enable `MetaTube` as the metadata & artwork agent on each of your
+*Movies* libraries (`Library → Edit → Advanced → Agent`).
+
+If `MetaTube` is missing from both sidebars even after a Plex restart,
+see issues
+[#44](https://github.com/metatube-community/metatube-plex-plugins/issues/44)
+and
+[#37](https://github.com/metatube-community/metatube-plex-plugins/issues/37)
+— in most cases the bundle folder ended up under the wrong path or Plex
+had not actually been restarted with the new directory in place.
+
 ## Documentation
 
 - [Plugin installation](https://metatube-community.github.io/wiki/plugin-installation/)

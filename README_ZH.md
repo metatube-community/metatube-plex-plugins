@@ -25,6 +25,28 @@
 
 _注意：本项目仅支持 Plex 最新的稳定版本。_
 
+## Plex Web 中的插件位置
+
+MetaTube 是**元数据代理（Agent）**，不是 Channel / Plug-in。所以即便已
+将 `MetaTube.bundle` 放入插件目录并重启了 Plex，它**也不会**出现在
+`设置 → 插件`（该侧边栏只显示 Webhooks、IP 摄像头、Trakt.tv 等
+Channel / Plug-in）。请到以下位置之一查找：
+
+- **`设置 → 代理`** —— 当前 Plex Web 的代理列表；或
+- **`设置 → 代理（旧）`** —— 旧版代理侧边栏（部分版本 / 主题下，
+  Plex Web 只会把它列在这一栏里）。
+
+找到后，请在 MetaTube 的首选项中配置 `API server` 与 `API token`，
+然后在每个*电影*媒体库中把 `MetaTube` 勾选为元数据下载器和图片
+获取器（`媒体库 → 编辑 → 高级 → 代理`）。
+
+若重启 Plex 后两处侧边栏都看不到 `MetaTube`，请参阅 issue
+[#44](https://github.com/metatube-community/metatube-plex-plugins/issues/44)
+和
+[#37](https://github.com/metatube-community/metatube-plex-plugins/issues/37)——
+绝大多数情况是 `MetaTube.bundle` 没有真正放进插件目录，或者
+Plex 还没读取到新目录就已启动。
+
 ## 文档
 
 - [插件安装](https://metatube-community.github.io/wiki/plugin-installation/)
