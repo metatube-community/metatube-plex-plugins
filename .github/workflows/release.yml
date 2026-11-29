@@ -12,6 +12,9 @@ on:
       - '.github/workflows/release.yml'
       - '*.bundle/**'
 
+permissions:
+  contents: write
+
 jobs:
   bundle:
     name: Bundle
